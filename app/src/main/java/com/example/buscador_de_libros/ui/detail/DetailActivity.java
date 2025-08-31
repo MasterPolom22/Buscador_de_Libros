@@ -1,23 +1,14 @@
 package com.example.buscador_de_libros.ui.detail;
 
 import android.os.Bundle;
-
 import androidx.activity.EdgeToEdge;
-import androidx.appcompat.app.AppCompatActivity;
-import androidx.core.graphics.Insets;
-import androidx.core.view.ViewCompat;
-import androidx.core.view.WindowInsetsCompat;
-import android.os.Bundle;
 import android.widget.Toast;
-
 import androidx.activity.ComponentActivity;
-import androidx.activity.EdgeToEdge;
 import androidx.lifecycle.ViewModelProvider;
-
 import com.example.buscador_de_libros.databinding.ActivityDetailBinding;
 import com.example.buscador_de_libros.model.Book;
 
-import com.example.buscador_de_libros.R;
+
 
 public class DetailActivity extends ComponentActivity {
     public static final String EXTRA_BOOK_ID = "book_id";
